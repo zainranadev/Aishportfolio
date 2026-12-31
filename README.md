@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ayesha Fatima — biotechnology portfolio
 
 A static React portfolio for Ayesha Fatima, built with React 19, Vite, Tailwind CSS, Motion, GSAP/ScrollTrigger, Lenis and a lazy procedural React Three Fiber scene. The portfolio has no backend or database. Contact form submissions open a prefilled email in the visitor's email application.
@@ -53,3 +54,6 @@ pnpm dlx vercel --prod
 ## Updating portfolio facts
 
 Edit `src/data/content.js` to change profile, skills, experience, education, leadership, or interests. The contact email and the About copy also live there. The initial HTML in `index.html` includes a concise crawler-readable profile fallback and the page metadata; update that summary if the main profile facts change.
+=======
+# Aishportfolio
+>>>>>>> 1126eb15996362f5ffcef37efdda37b389c0937f
